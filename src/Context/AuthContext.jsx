@@ -3,7 +3,8 @@ import React, { createContext, useState } from 'react'
 export const authDataContext = createContext()
 
 const AuthContext = ({children}) => {
-    const serverUrl = import.meta.env.VITE_SERVER_URL || "http://localhost:8000"
+    const serverUrl = import.meta.env.VITE_API_URL;
+    console.log(serverUrl,"urll")
     const [loading, setLoading] = useState(false)
 
     let value = {
